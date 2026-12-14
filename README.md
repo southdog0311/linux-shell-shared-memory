@@ -1,4 +1,4 @@
-# OS
+# linux-shell-shared-memory
 
 以 C 練習 Linux shell、程序控制與 System V 共享記憶體的作業系統課程專案。
 
@@ -60,4 +60,4 @@ os-share memory
 
 本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
 
-[GitHub 專案](https://github.com/southdog0311/OS)
+[GitHub 專案](https://github.com/southdog0311/linux-shell-shared-memory)
